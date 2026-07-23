@@ -23,8 +23,8 @@ try:
     break
   else:
     print("your order is not available")
-except:
-  print("only enter numbers for quantity")
+except ValueError:
+  print("enter only numbers for quantity please")
  # ch = input("Wish to continue?:[y/n]")
  # if ch=='y':
     #continue
